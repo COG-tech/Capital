@@ -1,0 +1,26 @@
+# ECSY Type Explorer
+
+> A self-reflection website for exploring Economic, Cultural, Social and Symbolic capital, their relative strengths and practical ways to develop them.
+
+The assessment is for education and personal reflection, not a medical diagnosis, an employment selection tool or a guarantee of outcomes.
+
+## Start here
+
+- [English assessment](https://cog-tech.github.io/Capital/en/): Explore the four capitals and take the assessment.
+- [Capital type library](https://cog-tech.github.io/Capital/en/types.html): The 24 ECSY types and associated guidance.
+- [Our theory](https://cog-tech.github.io/Capital/en/theory.html): Explanation of the conceptual framework.
+- [Resources](https://cog-tech.github.io/Capital/en/resources.html): Further reading and research.
+
+## Other languages
+
+- [Arabic](https://cog-tech.github.io/Capital/ar/)
+- [Bengali](https://cog-tech.github.io/Capital/bn/)
+- [Spanish](https://cog-tech.github.io/Capital/es/)
+- [Filipino](https://cog-tech.github.io/Capital/fil/)
+- [French](https://cog-tech.github.io/Capital/fr/)
+- [Hindi](https://cog-tech.github.io/Capital/hi/)
+- [Indonesian](https://cog-tech.github.io/Capital/id/)
+- [Portuguese](https://cog-tech.github.io/Capital/pt/)
+- [Russian](https://cog-tech.github.io/Capital/ru/)
+- [Simplified Chinese](https://cog-tech.github.io/Capital/zh-hans/)
+- [Traditional Chinese](https://cog-tech.github.io/Capital/zh-hant/)
