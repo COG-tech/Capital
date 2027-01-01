@@ -10,6 +10,7 @@
 {% assign creator_image = creator.image | absolute_url %}
 {% assign site_home = site.url | append: site.baseurl | append: "/en/" %}
 {% assign site_website_id = site_home | append: "#website" %}
+{% assign schema_page_url = page.url | replace: "/index.html", "/" | absolute_url %}
 {% assign page_language = page.lang | default: page.locale | default: site.locale | replace: "_", "-" %}
 {% if page.name == "index.html" and page.locale and creator.name %}
   {% unless meta_description contains creator.name %}
@@ -81,8 +82,8 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": {{ page.url | absolute_url | append: "#webpage" | jsonify }},
-  "url": {{ page.url | absolute_url | jsonify }},
+  "@id": {{ schema_page_url | append: "#webpage" | jsonify }},
+  "url": {{ schema_page_url | jsonify }},
   "name": {{ meta_title | strip | jsonify }},
   "description": {{ meta_description | strip | jsonify }},
   "inLanguage": {{ page_language | jsonify }},
