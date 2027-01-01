@@ -1,0 +1,10 @@
+.capital-analytics-control { margin: .75rem 0 0; font-size: .9rem; color:#243446; }
+.capital-analytics-settings { border:0; padding: .35rem 0; background:none; color:#244e85; text-decoration:underline; cursor:pointer; font:inherit; }
+.capital-analytics-panel[hidden], .capital-analytics-panel button[hidden] { display:none !important; }
+.capital-analytics-panel { margin:.5rem 0 0; padding:.85rem 1rem; border:1px solid #adb9c8; border-radius:.65rem; background:#fff; color:#152234; max-width: 42rem; }
+.capital-analytics-panel p { margin:0 0 .7rem; line-height:1.5; }
+.capital-analytics-panel p:empty { display:none; }
+.capital-analytics-panel button { display:inline-block; margin:.2rem .4rem .2rem 0; padding:.55rem .8rem; border:1px solid #305b91; border-radius:.4rem; cursor:pointer; font:inherit; }
+.capital-analytics-allow { background:#244e85; color:#fff; }
+.capital-analytics-deny { background:#fff; color:#244e85; }
+.capital-analytics-control button:focus-visible { outline:3px solid #e3aa34; outline-offset:2px; }

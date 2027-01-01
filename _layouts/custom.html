@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/base.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/components.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/analytics-consent.css' | relative_url }}">
   </head>
   <body class="layout--custom {{ page.group | default: 'group-ec' }}{% if page.classes %} {{ page.classes | join: ' ' }}{% endif %}" dir="{{ html_dir }}">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -35,5 +36,6 @@
     {% include scripts.html %}
     <script src="{{ '/assets/js/type-ui.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/lang.js' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/analytics-consent.js' | relative_url }}"></script>
   </body>
 </html>
