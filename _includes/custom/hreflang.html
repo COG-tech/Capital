@@ -3,8 +3,8 @@
 {% assign url_parts = page.url | split: "/" %}
 {% assign locale_segment = url_parts[1] %}
 {% assign rest_path = url_parts | slice: 2, url_parts.size | join: "/" %}
-{% if rest_path == "" %}
-  {% assign rest_path = "index.html" %}
+{% if rest_path == "index.html" %}
+  {% assign rest_path = "" %}
 {% endif %}
 {% assign locales = "en,es,fr,ar,hi,bn,pt,ru,id,zh-hans,zh-hant,fil" | split: "," %}
 {% for loc in locales %}
